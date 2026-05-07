@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Idris Olayinka Shoyemi — Full-stack developer building modern web applications with React, Node.js, and scalable APIs.">
+    <meta property="og:title" content="Idris Olayinka Shoyemi | Full Stack Portfolio">
+    <meta property="og:description" content="Full-stack developer portfolio showcasing projects, experience, skills, and contact details.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-portfolio-domain.com/">
+    <meta property="og:image" content="https://your-portfolio-domain.com/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <title>Idris Olayinka Shoyemi | Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">I-droid</div>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <ul class="nav-list" aria-live="polite">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#certifications">Certification</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#blog">Blog</a></li> 
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm Idris Olayinka Shoyemi</h1>
+                <p>Full-stack developer focused on modern, high-impact web applications.</p>
+                <div class="hero-actions">
+                    <a href="resume.pdf" class="btn">Download Resume</a>
+                    <a href="#contact" class="btn btn-outline">Hire Me</a>
+                </div>
+            </div>
+        </section>
+
+    <section id="about" class="section-glow">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am a fast-learning software developer with a strong foundation in responsive UI, performant front-ends, and scalable back-end APIs. My work philosophy is ‘design with empathy and build with precision’. I deliver mobile-first experiences with razor-sharp user flows that convert visitors into customers.</p>
+        </div>
+    </section>
+
+    <section id="experience" class="section-glow">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="timeline" aria-label="Experience timeline">
+                <article class="timeline-item">
+                    <time class="timeline-date">June 2024 - Present</time>
+                    <h3>Freelance Full-Stack Developer</h3>
+                    <p>Crafting UI/UX for e-commerce and SaaS products with React, Next.js, and Node.js. Led development of client delivery apps with real-time analytics and secure payment integration.</p>
+                </article>
+                <article class="timeline-item">
+                    <time class="timeline-date">Jan 2024 - May 2024</time>
+                    <h3>Junior Frontend Engineer</h3>
+                    <p>Built scalable UI components, improved accessibility, and boosted performance metrics through optimized CSS and JS patterns.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section-glow">
+        <div class="container">
+            <h2>Certification</h2>
+            <div class="cert-card">
+                <h3>A-Level in Computer Science & Mathematics</h3>
+                <p>Solid theoretical grounding in algorithms, data structures, networking, and problem solving. This academic base supports my strong engineering mindset and implementation quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-glow">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="section-columns">
+                <div>
+                    <h3>University of Technology</h3>
+                    <p>B.Sc. in Computer Science — Focus on software engineering, database design, and cloud-native application architecture.</p>
+                </div>
+                <div>
+                    <h3>Professional Training</h3>
+                    <p>Completed modern web development courses in React, Node.js, TypeScript, and production deployment practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-glow">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <p>"Idris built our dashboard quickly and with excellent attention to detail. The product launch went smoothly thanks to his proactive communication."</p>
+                    <span>— Product Manager, SaaS Startup</span>
+                </article>
+                <article class="testimonial-card">
+                    <p>"The API integration was clean and reliable. Idris understands both front-end usability and back-end performance."</p>
+                    <span>— Lead Engineer, E-commerce Platform</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-glow">
+        <div class="container">
+            <h2>Highlighted Projects</h2>
+            <div class="project-filters" role="toolbar" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="frontend">Front-end</button>
+                <button class="filter-btn" data-filter="backend">Back-end</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+            <div class="project-grid" id="projectGrid">
+                <article class="project-card" data-category="frontend">
+                    <h3>Crypto Dashboard</h3>
+                    <p>React dashboard with live real-time data and analytics, including charting, notifications, and resilience to data spikes.</p>
+                    <a href="#" class="btn">Live Demo</a>
+                </article>
+                <article class="project-card" data-category="backend">
+                    <h3>API Payment Service</h3>
+                    <p>Node.js/Express microservice with Stripe integration, JWT authentication, and extensible webhook handling.</p>
+                    <a href="#" class="btn">Source</a>
+                </article>
+                <article class="project-card" data-category="fullstack">
+                    <h3>E-commerce Web App</h3>
+                    <p>Next.js client with MongoDB back-end, personalized user sessions, and admin analytics dashboard with feature toggles.</p>
+                    <a href="#" class="btn">Case Study</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-glow">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Git</div>
+                <div class="skill">MongoDB</div>
+                <div class="skill">TypeScript</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section-glow">
+        <div class="container">
+            <h2>Featured Blog</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <h3>How to build a blazing fast PWA in 2026</h3>
+                    <p>Learn service worker caching strategies, bundle optimization, and reliable offline-first behavior in production apps.</p>
+                    <a href="#" class="btn">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <h3>Design systems that scale for startups</h3>
+                    <p>How to build reusable component libraries and consistent design tokens using Figma-to-code workflow.</p>
+                    <a href="#" class="btn">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <h3>Securing Node APIs with JWT and RBAC</h3>
+                    <p>Practical API protection patterns for modern full-stack products, including role-based access and security audits.</p>
+                    <a href="#" class="btn">Read More</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>Ready to build your next product with me?</h2>
+            <p>I deliver production-ready applications quickly, with clear communication and hands-on ownership.</p>
+            <a href="#contact" class="btn btn-cta">Start Your Project</a>
+        </div>
+    </section>
+
+    <section id="contact" class="section-glow">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Let’s make your idea a reality. Send a brief message or use one of the direct contact options below.</p>
+            <div class="contact-layout">
+                <form id="contactForm" class="contact-form" aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                    <p class="form-note">A new email draft will open with your message when submitted.</p>
+                </form>
+                <div class="contact-links" role="group" aria-label="Contact links">
+                    <a href="mailto:idris.o.shoyemi@example.com" class="contact-item" aria-label="Email Idris">
+                        <span class="contact-icon">✉️</span>
+                        <span class="contact-label">Email</span>
+                    </a>
+                    <a href="https://linkedin.com/in/idris-olayinka-shoyemi-4b851b3bb" target="_blank" rel="noopener" class="contact-item" aria-label="LinkedIn profile">
+                        <span class="contact-icon">🔗</span>
+                        <span class="contact-label">LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/I-droid-eng" target="_blank" rel="noopener" class="contact-item" aria-label="GitHub profile">
+                        <span class="contact-icon">🐙</span>
+                        <span class="contact-label">GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Idris Olayinka Shoyemi. All rights reserved.</p>
+        <button id="backToTop" aria-label="Back to top">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
